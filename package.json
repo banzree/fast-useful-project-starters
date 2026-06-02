@@ -1,0 +1,10 @@
+{
+  "name": "fast-useful-project-starters",
+  "version": "1.0.0",
+  "description": "Ten dependency-free Node.js starter projects for fast, useful GitHub builds.",
+  "private": true,
+  "scripts": {
+    "check": "node scripts/smoke-test.js"
+  },
+  "license": "MIT"
+}
